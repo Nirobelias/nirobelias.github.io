@@ -134,6 +134,51 @@
             }
         }
 
+        /* Projects & Research */
+        #work { background: #fff; padding-bottom: 7rem; }
+        #work .research { max-width: 1120px; margin: 3rem auto 0; color: #1d2340; text-align: left; }
+        #work .research * { text-transform: none; }
+        #work .research p { font-size: 1.5rem; line-height: 1.7; max-width: 68ch; }
+        #work .research h3 { color: #02094b; line-height: 1.3; letter-spacing: -.01em; text-wrap: balance; }
+        #work .research a { color: #4a0fa8; text-decoration: underline; text-underline-offset: .3em; }
+        #work .research a:hover { color: #02094b; }
+
+        #work .doctoral { background: #02094b; padding: 3.6rem 4rem; }
+        #work .doctoral h3 { color: #fff; font-size: 3rem; }
+        #work .doctoral p { color: #dfe3fa; font-size: 1.6rem; margin-top: 1rem; }
+        #work .doctoral .when { color: #ffc27a; margin-top: .6rem; font-weight: 600; }
+
+        #work .paper { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 4.5rem; align-items: start; padding: 5rem 0; border-bottom: 1px solid #d5d9ea; }
+        #work .paper figure a { display: block; border: 1px solid #d5d9ea; padding: 1rem; background: #fff; }
+        #work .paper figure img { display: block; width: 100%; height: auto; }
+        #work .paper figcaption { font-size: 1.3rem; line-height: 1.6; color: #4b5170; margin-top: 1rem; }
+        #work .paper h3 { font-size: 2.3rem; }
+        #work .paper .venue { font-weight: 600; margin-top: 1.2rem; }
+        #work .paper .when, #work .earlier .who { color: #4b5170; }
+        #work .paper .who { color: #4b5170; margin-top: 1.2rem; font-size: 1.4rem; }
+        #work .research .who strong { color: #02094b; font-weight: 600; }
+        #work .paper .summary { margin-top: 1.2rem; }
+        #work .paper .links { margin-top: 1.6rem; }
+        #work .paper details { margin-top: 1.6rem; }
+        #work .paper summary { cursor: pointer; font-size: 1.5rem; font-weight: 600; color: #4a0fa8; width: fit-content; }
+        #work .paper summary:focus-visible { outline: 3px solid #ffca28; outline-offset: 4px; }
+        #work .paper details p { margin-top: 1rem; font-size: 1.4rem; }
+
+        #work .earlier-title { font-size: 2.3rem; margin-top: 5rem; }
+        #work .earlier { list-style: none; margin-top: 1.5rem; }
+        #work .earlier li { display: grid; grid-template-columns: 9rem minmax(0, 1fr); gap: 2.5rem; padding: 2.4rem 0; border-top: 1px solid #d5d9ea; }
+        #work .earlier .year { font-size: 2rem; font-weight: 700; color: #c25e00; line-height: 1.3; font-variant-numeric: tabular-nums; }
+        #work .earlier h4 { font-size: 1.8rem; line-height: 1.4; color: #02094b; font-weight: 600; }
+        #work .research .earlier p { font-size: 1.4rem; margin-top: .4rem; max-width: 92ch; }
+
+        @media screen and (max-width: 768px) {
+            #work .doctoral { padding: 2.6rem 2.2rem; }
+            #work .doctoral h3 { font-size: 2.4rem; }
+            #work .paper { grid-template-columns: minmax(0, 1fr); gap: 2.4rem; padding: 3.6rem 0; }
+            #work .paper h3 { font-size: 2rem; }
+            #work .earlier li { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
+        }
+
         @media (prefers-reduced-motion: reduce) {
             *,
             *::before,
@@ -508,174 +553,99 @@
 
 
     <!-- Research and Projects Section -->
-    <section class="experience" id="work">
+    <section class="projects-research" id="work">
 
         <h2 class="heading">
             <i class="fas fa-laptop-code"></i> Projects & <span>Research</span>
         </h2>
 
-        <div class="timeline">
+        <div class="research">
 
-            <div class="container left">
-                <div class="content">
-                    <div class="tag">
-                        <h3>Ph.D. Research</h3>
-                        <h2>Nanoparticle-Enhanced Concrete</h2>
-                    </div>
+            <article class="doctoral">
+                <h3>Nanoparticle-enhanced concrete</h3>
+                <p class="when">Doctoral research, Louisiana Tech University, March 2024 to present</p>
+                <p>I study how nanoparticles in concrete can improve its mechanical strength, durability and long-term service performance.</p>
+            </article>
 
-                    <div class="desc">
-                        <h3>Louisiana Tech University</h3>
-                        <p>March 2024 – Present</p>
-                        <p>
-                            Researching the use of nanoparticles in concrete
-                            to enhance mechanical strength, durability,
-                            and long-term service performance.
-                        </p>
-                    </div>
+            <article class="paper">
+                <figure>
+                    <a href="./assets/images/rice-attention-rollout.png" target="_blank" rel="noopener">
+                        <img src="./assets/images/rice-attention-rollout.png" width="906" height="668" loading="lazy" alt="Rice leaf photos with heatmaps showing where the model looks, on lab and field images">
+                    </a>
+                    <figcaption>Where the model looks. On lab photos (middle row) it follows the leaf. On field photos (bottom row) its attention scatters.</figcaption>
+                </figure>
+                <div>
+                    <h3>From Laboratory to Field: Improving Rice Disease Diagnosis with Attention-Consistent Vision Transformers</h3>
+                    <p class="venue">13th ICIEV &amp; 8th IVPR, Kyushu Institute of Technology, Japan</p>
+                    <p class="when">Conference paper, December 23, 2026</p>
+                    <p class="who">Jannatul Ferdous Lopa, Rabeya Khan, <strong>Md Elias Hossen</strong>, Md Farhan Sadik, Ariq Arko, Samin Yaser, Apurbo Biswas, A S M Ahsanul Sarkar Akib</p>
+                    <p class="summary">A model trained on lab photos of rice leaves reached only 31.58% accuracy on photos from real fields. Fine-tuning it on 1,210 field images raised that to about 83%.</p>
+                    <details>
+                        <summary>Read the abstract</summary>
+                        <p>Rice disease classifiers are usually trained and tested on close-up leaf images taken under controlled conditions, yet they are meant to be used on smartphone photographs taken in the field. How much accuracy and explanation quality Vision Transformers (ViTs) lose under this lab-to-field shift has rarely been measured. We study this question on a benchmark built from a public lab-style dataset and a public field dataset that share three disease classes and a healthy class. A data-efficient image transformer (DeiT) trained on lab images reaches 87.60% accuracy on lab images but only 31.58% on field images, and the faithfulness of its attention explanations falls at the same time, with the insertion area under the curve (AUC) dropping from 0.82 to 0.49 on 200 images per domain. We propose an attention-consistency regularizer that asks the attention maps of a normal view and a field-like view of the same training image to agree; without any field image, it raises field accuracy to 36.22%, and an ablation shows that this gain comes mainly from mixing the two views rather than from the consistency term itself. Finetuning on 1,210 labeled field images brings field accuracy to about 83%, and the regularized model keeps more of its lab accuracy after finetuning. These results show that agricultural vision models should be evaluated on field images for both accuracy and explanation faithfulness, and that a small labeled field set closes most of the gap.</p>
+                    </details>
+                    <p class="links"><a href="https://cennser.org/ICIEV" target="_blank" rel="noopener">Conference website</a></p>
                 </div>
-            </div>
+            </article>
 
-            <div class="container right">
-                <div class="content">
-                    <div class="tag">
-                        <h3>Conference Paper · ICIEV &amp; IVPR 2026</h3>
-                        <h2>From Laboratory to Field: Improving Rice Disease Diagnosis with Attention-Consistent Vision Transformers</h2>
-                    </div>
-
-                    <div class="desc">
-                        <h3>13th ICIEV &amp; 8th IVPR, Kyushu Institute of Technology, Japan</h3>
-                        <p>December 23, 2026</p>
-                        <p>Jannatul Ferdous Lopa, Rabeya Khan, <strong>Md Elias Hossen</strong>, Md Farhan Sadik, Ariq Arko, Samin Yaser, Apurbo Biswas, A S M Ahsanul Sarkar Akib</p>
-                        <p>
-                            Measures how a rice disease model trained on lab images
-                            performs on field photographs, and shows that fine-tuning on
-                            1,210 field images raises field accuracy from 31.58% to about 83%.
-                        </p>
-                        <p>
-                            <a href="./assets/images/rice-attention-rollout.png" target="_blank" rel="noopener">
-                                <img src="./assets/images/rice-attention-rollout.png" alt="Attention heatmaps on lab and field rice leaf images" loading="lazy"
-                                    style="display:block;width:calc(100% - 1.5rem);height:auto;margin:1rem 0 .5rem;border-radius:.5rem;background:#fff;">
-                            </a>
-                            Model attention on lab images (middle row) and field images (bottom row).
-                        </p>
-                        <p>
-                            <a href="https://cennser.org/ICIEV"
-                                target="_blank" rel="noopener">
-                                View conference
-                            </a>
-                        </p>
-                    </div>
+            <article class="paper">
+                <figure>
+                    <a href="./assets/images/stroke-shap-summary.png" target="_blank" rel="noopener">
+                        <img src="./assets/images/stroke-shap-summary.png" width="1100" height="1024" loading="lazy" alt="SHAP summary plot of the stroke model, with age as the most influential feature">
+                    </a>
+                    <figcaption>What drives the predictions. Each dot is a patient, and age has the largest effect in this dataset.</figcaption>
+                </figure>
+                <div>
+                    <h3>Optimizing Stroke Risk Prediction: A Machine Learning Pipeline Combining ROS-Balanced Ensembles and XAI</h3>
+                    <p class="venue">13th ICIEV &amp; 8th IVPR, Kyushu Institute of Technology, Japan</p>
+                    <p class="when">Conference paper, December 21, 2026</p>
+                    <p class="who">Raduana Khawla, <strong>Md Elias Hossen</strong>, A S M Ahsanul Sarkar Akib, Mohammad Ahanaf Faiyaz, Nusrat Jahan Trisna</p>
+                    <p class="summary">A stroke classification pipeline tested on two public datasets, with SHAP and LIME explaining its predictions. It also shows how oversampling before splitting the data makes results look better than they are.</p>
+                    <details>
+                        <summary>Read the abstract</summary>
+                        <p>Stroke’s high death and permanent disability rates make it a major worldwide health burden. Consequently, early detection of risks plays a key role in making interventions and formulating preventative measures. In this work, we design an interpretable ML pipeline for classification of stroke risk cases using ensemble learning with XAI and evaluate our pipeline using two public datasets (SPD and SDP). To avoid information leakage, each dataset was first split into stratified training and test sets, and all preprocessing steps, including random oversampling (ROS), were fitted on the training data only. Ten machine learning models were tuned with nested cross-validation, and a weighted soft-voting ensemble of Random Forest, ExtraTrees and XGBoost was built from them. On the SPD test set, where only 4.87% of patients had a stroke, the ensemble reached a ROC-AUC of 81.10% and a sensitivity of 46.00% at 89.61% specificity. On SDP, its ROC-AUC was 84.56%. The ensemble did not outperform the best single model on either dataset. We also found that applying ROS before splitting the data, as is common in earlier work, raised the SPD ROC-AUC to 97.54%, a result that does not hold for unseen patients. SHAP and LIME both showed that age drove most predictions on SPD, while hypertension, heart disease and diabetes were the main factors on SDP. Since both datasets are cross-sectional, the models identify existing stroke cases rather than predict future strokes, and validation on longitudinal clinical data is still needed.</p>
+                    </details>
+                    <p class="links"><a href="https://cennser.org/ICIEV" target="_blank" rel="noopener">Conference website</a></p>
                 </div>
-            </div>
+            </article>
 
-            <div class="container left">
-                <div class="content">
-                    <div class="tag">
-                        <h3>Conference Paper · ICIEV &amp; IVPR 2026</h3>
-                        <h2>Optimizing Stroke Risk Prediction: A Machine Learning Pipeline Combining ROS-Balanced Ensembles and XAI</h2>
+            <h3 class="earlier-title">Earlier papers and projects</h3>
+            <ul class="earlier">
+                <li>
+                    <span class="year">2025</span>
+                    <div>
+                        <h4>Automatic Real Time Vehicle (Any Type of) Number Plate Recognition</h4>
+                        <p>8th International Conference on Mechanical Engineering and Renewable Energy (ICMERE 2025), Chattogram, Bangladesh</p>
+                        <p class="who">Md Maruf Prodhan, <strong>Md Elias Hossen</strong>, Jannatul Tasnim, Shuvendhu Malakar, Md Rokunuzzaman</p>
+                        <p><a href="https://www.researchgate.net/profile/Md-Elias-Hossen" target="_blank" rel="noopener">Find it on ResearchGate</a></p>
                     </div>
-
-                    <div class="desc">
-                        <h3>13th ICIEV &amp; 8th IVPR, Kyushu Institute of Technology, Japan</h3>
-                        <p>December 21, 2026</p>
-                        <p>Raduana Khawla, <strong>Md Elias Hossen</strong>, A S M Ahsanul Sarkar Akib, Mohammad Ahanaf Faiyaz, Nusrat Jahan Trisna</p>
-                        <p>
-                            An interpretable stroke classification pipeline with
-                            leakage-free evaluation on two public datasets, using
-                            SHAP and LIME to explain its predictions.
-                        </p>
-                        <p>
-                            <a href="./assets/images/stroke-shap-summary.png" target="_blank" rel="noopener">
-                                <img src="./assets/images/stroke-shap-summary.png" alt="SHAP summary plot of stroke model features, with age ranked first" loading="lazy"
-                                    style="display:block;width:calc(100% - 1.5rem);height:auto;margin:1rem 0 .5rem;border-radius:.5rem;background:#fff;">
-                            </a>
-                            SHAP summary: age has the largest effect on predictions in the SPD dataset.
-                        </p>
-                        <p>
-                            <a href="https://cennser.org/ICIEV"
-                                target="_blank" rel="noopener">
-                                View conference
-                            </a>
-                        </p>
+                </li>
+                <li>
+                    <span class="year">2024</span>
+                    <div>
+                        <h4>Sustainable Vehicle Obstacle Detection and Collision Avoidance Machine Learning of Things (MLoT) System</h4>
+                        <p>5th International Conference on Energy and Power (ICEP 2024), Bali, Indonesia</p>
+                        <p class="who">Matsive Ali, Anik Saha, <strong>Md Elias Hossen</strong>, Seedahmed S. Mahmoud, Md. Rokunuzzaman, Harun Chowdhury</p>
+                        <p><a href="https://www.researchgate.net/profile/Md-Elias-Hossen" target="_blank" rel="noopener">Find it on ResearchGate</a></p>
                     </div>
-                </div>
-            </div>
-
-            <div class="container right">
-                <div class="content">
-                    <div class="tag">
-                        <h3>Conference Paper · November 2025</h3>
-                        <h2>Automatic Real Time Vehicle (Any Type of) Number Plate Recognition</h2>
+                </li>
+                <li>
+                    <span class="year">2022</span>
+                    <div>
+                        <h4>Integrating Artificial Intelligence and IoT in Automation of a Manufacturing Device</h4>
+                        <p>International Conference on Mechanical, Industrial and Materials Engineering (ICMIME 2022), RUET, Rajshahi, Bangladesh</p>
+                        <p class="who">Ashraful Islam, Kazi Shakhaowat Hossain Mony, Shahajada Mahmudul Hasan, <strong>Md Elias Hossen</strong></p>
+                        <p><a href="https://www.ruet.ac.bd/hasansuclab" target="_blank" rel="noopener">Research group</a></p>
                     </div>
-
-                    <div class="desc">
-                        <h3>Conference Paper</h3>
-                        <p>
-                            <a href="https://www.researchgate.net/profile/Md-Elias-Hossen"
-                                target="_blank" rel="noopener">
-                                View ResearchGate profile
-                            </a>
-                        </p>
+                </li>
+                <li>
+                    <span class="year">2020–22</span>
+                    <div>
+                        <h4>IoT-Based Security and Surveillance System</h4>
+                        <p>Research project, August 2020 to December 2022. Project assistant under the supervision of Professor Dr. Md. Rokunuzzaman.</p>
                     </div>
-                </div>
-            </div>
-
-            <div class="container left">
-                <div class="content">
-                    <div class="tag">
-                        <h3>Conference Paper · ICEP 2024</h3>
-                        <h2>Sustainable Vehicle Obstacle Detection and Collision Avoidance Machine Learning of Things (MLoT) System</h2>
-                    </div>
-
-                    <div class="desc">
-                        <h3>International Conference on Energy and Power</h3>
-                        <p>December 2024</p>
-                        <p>
-                            <a href="https://www.researchgate.net/profile/Md-Elias-Hossen"
-                                target="_blank" rel="noopener">
-                                View ResearchGate profile
-                            </a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container right">
-                <div class="content">
-                    <div class="tag">
-                        <h3>Conference Paper · ICMIME 2022</h3>
-                        <h2>Integrating Artificial Intelligence and IoT in Automation of a Manufacturing Device</h2>
-                    </div>
-
-                    <div class="desc">
-                        <h3>International Conference on Mechanical, Industrial and Materials Engineering</h3>
-                        <p>2022</p>
-                        <p>
-                            <a href="https://www.ruet.ac.bd/hasansuclab"
-                                target="_blank" rel="noopener">
-                                Research Group
-                            </a>
-                        </p>
-                    </div>
-                </div>
-            </div>
-
-            <div class="container left">
-                <div class="content">
-                    <div class="tag">
-                        <h3>Research Project</h3>
-                        <h2>IoT-Based Security and Surveillance System</h2>
-                    </div>
-
-                    <div class="desc">
-                        <p>August 2020 – December 2022</p>
-                        <p>
-                            Project assistant under the supervision of
-                            Professor Dr. Md. Rokunuzzaman.
-                        </p>
-                    </div>
-                </div>
-            </div>
+                </li>
+            </ul>
 
         </div>
     </section>
