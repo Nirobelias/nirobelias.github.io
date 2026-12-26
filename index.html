@@ -179,6 +179,25 @@
             #work .earlier li { grid-template-columns: minmax(0, 1fr); gap: .6rem; }
         }
 
+        /* Professional Experience */
+        #experience { background: #f7f7f7; min-height: 0; padding-bottom: 7rem; }
+        #experience .roles { max-width: 1120px; margin: 3rem auto 0; list-style: none; color: #1d2340; text-align: left; }
+        #experience .roles * { text-transform: none; }
+        #experience .role { display: grid; grid-template-columns: 21rem minmax(0, 1fr); gap: 4.5rem; padding: 4rem 0; border-top: 1px solid #d5d9ea; }
+        #experience .role:first-child { border-top: 4px solid #02094b; }
+        #experience .dates { text-wrap: balance; font-size: 1.6rem; font-weight: 700; line-height: 1.5; color: #b85900; }
+        #experience .place { font-size: 1.4rem; line-height: 1.6; color: #4b5170; margin-top: .4rem; }
+        #experience .role h3 { font-size: 2.3rem; line-height: 1.3; letter-spacing: -.01em; color: #02094b; text-wrap: balance; }
+        #experience .org { font-size: 1.6rem; font-weight: 600; line-height: 1.6; margin-top: .6rem; }
+        #experience .role ul { list-style-type: disc; padding-left: 2rem; margin-top: 1.4rem; max-width: 70ch; font-size: 1.5rem; }
+        #experience .role ul li { font-size: 1.5rem; line-height: 1.7; margin-top: .8rem; }
+        #experience .role ul li::marker { color: #b85900; }
+
+        @media screen and (max-width: 768px) {
+            #experience .role { grid-template-columns: minmax(0, 1fr); gap: 1.4rem; padding: 3rem 0; }
+            #experience .role h3 { font-size: 2rem; }
+        }
+
         @media (prefers-reduced-motion: reduce) {
             *,
             *::before,
@@ -652,110 +671,55 @@
 
 
     <!-- Professional Experience Section -->
-    <section class="experience" id="experience">
+    <section class="work-experience" id="experience">
 
         <h2 class="heading">
             <i class="fas fa-briefcase"></i> Professional <span>Experience</span>
         </h2>
 
-        <div class="timeline">
-
-            <div class="container right">
-                <div class="content">
-
-                    <div class="tag">
-                        <h3>Graduate Research Assistant</h3>
-                        <h2>Louisiana Tech University – Industrial Assessment Center</h2>
-                    </div>
-
-                    <div class="desc">
-                        <h3>Research & Industrial Energy Assessments</h3>
-                        <p>March 2024 – Present | Ruston, Louisiana</p>
-
-                        <ul>
-                            <li>
-                                Conduct and support industrial energy assessments
-                                by evaluating facility equipment, processes,
-                                and operating conditions.
-                            </li>
-
-                            <li>
-                                Prepare practical recommendations to improve
-                                energy efficiency, equipment performance,
-                                and material utilization.
-                            </li>
-
-                            <li>
-                                Take on team-lead and safety-lead responsibilities
-                                when assigned, including task coordination,
-                                assessment planning, equipment preparation,
-                                data collection, and safe work practices.
-                            </li>
-                        </ul>
-                    </div>
-
+        <ol class="roles">
+            <li class="role">
+                <div>
+                    <p class="dates">March 2024 to present</p>
+                    <p class="place">Ruston, Louisiana</p>
                 </div>
-            </div>
-
-            <div class="container left">
-                <div class="content">
-
-                    <div class="tag">
-                        <h3>Mechanical Engineer – Research & Development</h3>
-                        <h2>Robo Tech Valley</h2>
-                    </div>
-
-                    <div class="desc">
-                        <h3>Dhaka, Bangladesh</h3>
-                        <p>January 2023 – January 2024</p>
-
-                        <ul>
-                            <li>
-                                Designed robotic mechanisms and supported
-                                linkage-kinematics analysis and mechanical
-                                system development.
-                            </li>
-
-                            <li>
-                                Performed finite element analysis, including
-                                static-stress and fatigue assessments of
-                                3D-printed components.
-                            </li>
-
-                            <li>
-                                Designed, fabricated, assembled, and tested
-                                robotic arms, grippers, shafts, gearboxes,
-                                motor mounts, and drive systems.
-                            </li>
-
-                            <li>
-                                Supported prototype validation through
-                                stiffness, deflection, vibration,
-                                tolerance, and field testing.
-                            </li>
-                        </ul>
-                    </div>
-
+                <div>
+                    <h3>Graduate Research Assistant</h3>
+                    <p class="org">Louisiana Tech University, Industrial Assessment Center</p>
+                    <ul>
+                        <li>Conduct and support industrial energy assessments by evaluating facility equipment, processes and operating conditions.</li>
+                        <li>Prepare practical recommendations to improve energy efficiency, equipment performance and material utilization.</li>
+                        <li>Take on team-lead and safety-lead responsibilities when assigned, including task coordination, assessment planning, equipment preparation, data collection and safe work practices.</li>
+                    </ul>
                 </div>
-            </div>
-
-            <div class="container right">
-                <div class="content">
-
-                    <div class="tag">
-                        <h3>Industrial Attachment</h3>
-                        <h2>Kodda 150 MW Power Plant</h2>
-                    </div>
-
-                    <div class="desc">
-                        <h3>Trainee</h3>
-                        <p>April 2021 – May 2021 | Gazipur, Bangladesh</p>
-                    </div>
-
+            </li>
+            <li class="role">
+                <div>
+                    <p class="dates">January 2023 to January 2024</p>
+                    <p class="place">Dhaka, Bangladesh</p>
                 </div>
-            </div>
-
-        </div>
+                <div>
+                    <h3>Mechanical Engineer, Research and Development</h3>
+                    <p class="org">Robo Tech Valley</p>
+                    <ul>
+                        <li>Designed robotic mechanisms and supported linkage-kinematics analysis and mechanical system development.</li>
+                        <li>Performed finite element analysis, including static-stress and fatigue assessments of 3D-printed components.</li>
+                        <li>Designed, fabricated, assembled and tested robotic arms, grippers, shafts, gearboxes, motor mounts and drive systems.</li>
+                        <li>Supported prototype validation through stiffness, deflection, vibration, tolerance and field testing.</li>
+                    </ul>
+                </div>
+            </li>
+            <li class="role">
+                <div>
+                    <p class="dates">April 2021 to May 2021</p>
+                    <p class="place">Gazipur, Bangladesh</p>
+                </div>
+                <div>
+                    <h3>Industrial Attachment Trainee</h3>
+                    <p class="org">Kodda 150 MW Power Plant</p>
+                </div>
+            </li>
+        </ol>
     </section>
 
 
