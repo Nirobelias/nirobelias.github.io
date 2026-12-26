@@ -217,6 +217,31 @@
             #skills .skill-group li { font-size: 1.6rem; }
         }
 
+        /* About Me */
+        #about { background: #fff; min-height: 0; padding-top: 5rem; padding-bottom: 7rem; }
+        #about .profile { max-width: 1120px; margin: 4rem auto 0; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 6rem; align-items: start; text-align: left; color: #1d2340; }
+        #about .profile * { text-transform: none; }
+        #about .portrait { background: #fff; border: 1px solid #d5d9ea; border-bottom: 6px solid #02094b; padding-top: 2rem; }
+        #about .portrait img { display: block; width: 100%; height: auto; }
+        #about .lead { font-size: 2.6rem; font-weight: 600; line-height: 1.4; letter-spacing: -.01em; color: #02094b; text-wrap: pretty; }
+        #about .bio { font-size: 1.6rem; line-height: 1.75; margin-top: 1.6rem; max-width: 66ch; }
+        #about .details { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 4rem; margin-top: 3rem; border-top: 1px solid #d5d9ea; }
+        #about .details div { padding: 1.4rem 0; border-bottom: 1px solid #d5d9ea; }
+        #about .details dt { font-size: 1.3rem; color: #4b5170; }
+        #about .details dd { font-size: 1.5rem; font-weight: 600; line-height: 1.6; overflow-wrap: anywhere; }
+        #about .details a { color: #4a0fa8; text-decoration: underline; text-underline-offset: .3em; }
+        #about .details a:hover { color: #02094b; }
+        #about .resume-link { display: inline-block; margin-top: 3rem; padding: 1.3rem 2.6rem; background: #02094b; color: #fff; font-size: 1.6rem; font-weight: 600; }
+        #about .resume-link:hover { background: #4a0fa8; }
+
+        @media screen and (max-width: 768px) {
+            #about .profile { grid-template-columns: minmax(0, 1fr); gap: 3rem; }
+            #about .portrait { max-width: 32rem; width: 100%; margin: 0 auto; }
+            #about .lead { font-size: 2.1rem; }
+            #about .bio { font-size: 1.5rem; }
+            #about .details { grid-template-columns: minmax(0, 1fr); }
+        }
+
         @media (prefers-reduced-motion: reduce) {
             *,
             *::before,
@@ -335,77 +360,73 @@
 
 
     <!-- About Section -->
-    <section class="about" id="about">
+    <section class="about-me" id="about">
 
         <h2 class="heading">
             <i class="fas fa-user-alt"></i> About <span>Me</span>
         </h2>
 
-        <div class="row">
+        <div class="profile">
 
-            <div class="image">
+            <div class="portrait">
                 <img draggable="false"
-                    class="tilt"
                     src="./assets/images/elias.png"
+                    width="2629" height="2808"
                     alt="Md Elias Hossen">
             </div>
 
-            <div class="content">
-
-                <h3>I'm Elias</h3>
-
-                <span class="tag">
-                    Mechanical Engineer | Ph.D. Researcher
-                </span>
-
-                <p align="justify">
-                    I am a Mechanical Engineer and Ph.D. student at Louisiana Tech
-                    University in Ruston, Louisiana, specializing in Micro and
-                    Nanoscale Engineering. My doctoral research focuses on
-                    nanoparticle-enhanced concrete to improve mechanical strength,
-                    durability, and long-term service life.
-
-                    <br><br>
-
-                    I am interested in applying engineering fundamentals,
-                    experimental research, and data-driven methods to practical
-                    engineering problems.
-
-                    <br><br>
-
-                    My professional experience spans mechanical research and
-                    development, robotic mechanism design, finite element analysis,
-                    prototyping, fabrication, and dynamic testing. Through
-                    Louisiana Tech University's Industrial Assessment Center,
-                    I also contribute to industrial energy assessments and develop
-                    practical recommendations for improving equipment performance,
-                    energy efficiency, and material use.
-
-                    <br><br>
-
-                    I am registered as an Engineer-in-Training (EIT) in Maryland
-                    and have passed the NCEES Principles and Practice of Engineering
-                    examination in HVAC and Refrigeration.
+            <div>
+                <p class="lead">
+                    I'm Elias, a mechanical engineer and Ph.D. student at
+                    Louisiana Tech University. I work on making concrete
+                    stronger and longer-lasting with nanoparticles.
                 </p>
 
-                <div class="box-container">
-                    <div class="box">
-                        <p><span>University email:</span> meh099@latech.edu</p>
-                        <p><span>Personal email:</span> eliashossennirob@gmail.com</p>
-                        <p><span>Location:</span> Ruston, Louisiana, USA</p>
-                        <p><span>Phone:</span> +1 (318) 278-7524</p>
+                <p class="bio">
+                    I specialize in Micro and Nanoscale Engineering, and I like
+                    applying engineering fundamentals, experiments and
+                    data-driven methods to practical problems.
+                </p>
+
+                <p class="bio">
+                    My experience covers mechanical research and development,
+                    robotic mechanism design, finite element analysis,
+                    prototyping, fabrication and dynamic testing. At Louisiana
+                    Tech's Industrial Assessment Center, I also contribute to
+                    industrial energy assessments and recommend ways to improve
+                    equipment performance, energy efficiency and material use.
+                </p>
+
+                <p class="bio">
+                    I am registered as an Engineer-in-Training (EIT) in Maryland
+                    and have passed the NCEES Principles and Practice of
+                    Engineering examination in HVAC and Refrigeration.
+                </p>
+
+                <dl class="details">
+                    <div>
+                        <dt>University email</dt>
+                        <dd><a href="mailto:meh099@latech.edu">meh099@latech.edu</a></dd>
                     </div>
-                </div>
+                    <div>
+                        <dt>Personal email</dt>
+                        <dd><a href="mailto:eliashossennirob@gmail.com">eliashossennirob@gmail.com</a></dd>
+                    </div>
+                    <div>
+                        <dt>Phone</dt>
+                        <dd><a href="tel:+13182787524">+1 (318) 278-7524</a></dd>
+                    </div>
+                    <div>
+                        <dt>Location</dt>
+                        <dd>Ruston, Louisiana, USA</dd>
+                    </div>
+                </dl>
 
-                <div class="resumebtn">
-                    <a href="https://drive.google.com/file/d/18VyaEWbr1M9BihIn3HKJjPMnrpGMRj2i/view?usp=sharing"
-                        target="_blank" rel="noopener" class="btn">
-                        <span>Resume</span>
-                        <i class="fas fa-chevron-right"></i>
-                    </a>
-                </div>
-
+                <a class="resume-link"
+                    href="https://drive.google.com/file/d/18VyaEWbr1M9BihIn3HKJjPMnrpGMRj2i/view?usp=sharing"
+                    target="_blank" rel="noopener">View my resume</a>
             </div>
+
         </div>
     </section>
 
